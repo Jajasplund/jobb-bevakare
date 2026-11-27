@@ -1,13 +1,5 @@
 [
   {
-    "name": "Adda",
-    "category": "Fokuskund",
-    "url": "https://jobb.adda.se/jobs",
-    "job_link_pattern": "jobb.adda.se/jobs/",
-    "use_playwright": true,
-    "competitor_slugs": ["adda"]
-  },
-  {
     "name": "Ahlsell",
     "category": "Fokuskund",
     "url": "https://jobb.ahlsell.se/jobs",
